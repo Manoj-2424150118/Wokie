@@ -77,7 +77,7 @@ dependencies {
     implementation("androidx.compose.material:material-icons-core")
 
     // Google Tink for Military-Grade E2EE Encryption
-    implementation("com.google.crypto.tink:tink-android:1.8.0")
+    implementation("com.google.crypto.tink:tink-android:1.24.0")
     
     // Nearby Connections for Bluetooth/WiFi Mesh Off-grid capabilities
     implementation("com.google.android.gms:play-services-nearby:19.0.0")
