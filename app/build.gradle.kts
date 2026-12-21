@@ -1,6 +1,7 @@
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
+    id("org.jetbrains.kotlin.plugin.compose")
 }
 
 android {
@@ -52,9 +53,6 @@ android {
     buildFeatures {
         compose = true
     }
-    composeOptions {
-        kotlinCompilerExtensionVersion = "1.5.14"
-    }
     testOptions {
         unitTests.isReturnDefaultValues = true
     }
@@ -77,7 +75,7 @@ dependencies {
     implementation("androidx.compose.material:material-icons-core")
 
     // Google Tink for Military-Grade E2EE Encryption
-    implementation("com.google.crypto.tink:tink-android:1.8.0")
+    implementation("com.google.crypto.tink:tink-android:1.24.0")
     
     // Nearby Connections for Bluetooth/WiFi Mesh Off-grid capabilities
     implementation("com.google.android.gms:play-services-nearby:19.0.0")
