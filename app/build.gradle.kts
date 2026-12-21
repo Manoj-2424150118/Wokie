@@ -81,7 +81,7 @@ dependencies {
     implementation("com.google.android.gms:play-services-nearby:19.0.0")
     
     // Biometric Authentication
-    implementation("androidx.biometric:biometric:1.1.0")
+    implementation("androidx.biometric:biometric:1.4.0")
 
     // Testing
     testImplementation("junit:junit:4.13.2")
