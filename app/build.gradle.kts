@@ -78,7 +78,7 @@ dependencies {
     implementation("com.google.crypto.tink:tink-android:1.24.0")
     
     // Nearby Connections for Bluetooth/WiFi Mesh Off-grid capabilities
-    implementation("com.google.android.gms:play-services-nearby:19.0.0")
+    implementation("com.google.android.gms:play-services-nearby:19.5.1")
     
     // Biometric Authentication
     implementation("androidx.biometric:biometric:1.1.0")
